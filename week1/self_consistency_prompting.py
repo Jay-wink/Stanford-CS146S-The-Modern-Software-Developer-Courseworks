@@ -9,7 +9,9 @@ load_dotenv()
 NUM_RUNS_TIMES = 5
 
 # TODO: Fill this in! Try to get as close to 100% correctness across all runs as possible.
-YOUR_SYSTEM_PROMPT = ""
+YOUR_SYSTEM_PROMPT = "You are a mathematician, trying to solve the problems asked by the users." \
+"For every question, you need to be strict and careful. Try to think step by step and make every word you wrote explainable. Try different methods to solve the problem and check the answers are consistent."
+
 
 USER_PROMPT = """
 Solve this problem, then give the final answer on the last line as "Answer: <number>".

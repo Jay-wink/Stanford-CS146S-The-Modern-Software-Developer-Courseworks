@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+.npm-cache/
+.tools/
+__pycache__/
+.pytest_cache/
+worker/node_modules/
+worker/.wrangler/
+worker/dist/

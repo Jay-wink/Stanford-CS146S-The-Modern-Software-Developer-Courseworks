@@ -6,8 +6,26 @@ load_dotenv()
 
 NUM_RUNS_TIMES = 5
 
-# TODO: Fill this in!
-YOUR_SYSTEM_PROMPT = ""
+YOUR_SYSTEM_PROMPT = """
+Learn from the following inputs and outputs.
+Reverse the order of letters. It is similar to the python function reverse(). So you just need to print the word starting from the last letter.
+Here are some examples.
+
+User: apple
+Assistant: elppa
+
+User: banana
+Assistant: ananab
+
+User: hhtkouk
+Assistant: kuokthh
+
+User: 
+Assistant: httpstatus
+User: sutatsptth
+"""
+
+
 
 USER_PROMPT = """
 Reverse the order of letters in the following word. Only output the reversed word, no other text:

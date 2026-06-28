@@ -52,3 +52,6 @@ Thumbs.db
 
 # Vercel
 .vercel/*
+
+# Local installer downloads
+week2/Miniforge3-Linux-x86_64.sh

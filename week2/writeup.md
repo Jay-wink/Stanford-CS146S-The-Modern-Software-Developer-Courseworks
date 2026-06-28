@@ -22,12 +22,23 @@ For each exercise, please include what prompts you used to generate the answer, 
 ### Exercise 1: Scaffold a New Feature
 Prompt: 
 ```
-TODO
+现在的extract_action_items() in app/services/extract.py还不够强大，以至于app只能进行bullet points这种识别
+Your task is to implement an LLM-powered alternative, extract_action_items_llm(), that utilizes Ollama to perform action item extraction via a large language model.
+
+要修改的文件: extract.py
+
+Follow-up prompt: 你要把原来调用extract_action_items的地方换成extract_action_items_llm()，用新的函数
+
+Test prompt: 测试现在的代码是否真的能调用ollama llama3.1-8b并返回测试结果
 ``` 
 
 Generated Code Snippets:
 ```
-TODO: List all modified code files with the relevant line numbers.
+app/services/extract.py
+- Lines 20-31: configurable Ollama model, JSON-array schema, and extraction prompt.
+- Lines 83-113: extract_action_items_llm(), which calls Ollama with structured output and validates the parsed JSON result.
+- Lines 116-143: response-content extraction plus empty-item removal and order-preserving deduplication helpers.
+- app/routers/action_items.py, lines 8 and 25-27: the `/action-items/extract` endpoint now imports and invokes `extract_action_items_llm()`.
 ```
 
 ### Exercise 2: Add Unit Tests

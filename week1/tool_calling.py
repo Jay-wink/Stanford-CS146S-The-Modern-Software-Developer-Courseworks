@@ -69,8 +69,15 @@ TOOL_REGISTRY: Dict[str, Callable[..., str]] = {
 # Prompt scaffolding
 # ==========================
 
-# TODO: Fill this in!
-YOUR_SYSTEM_PROMPT = ""
+YOUR_SYSTEM_PROMPT = """
+When the user needs to call tools, output exactly the json in the following format and nothing else:
+{
+  "tool": "ok",
+  "args": {
+    "file_path": ""
+  }
+}
+"""
 
 
 def resolve_path(p: str) -> str:

@@ -7,8 +7,8 @@ load_dotenv()
 
 NUM_RUNS_TIMES = 5
 
-# TODO: Fill this in!
-YOUR_SYSTEM_PROMPT = ""
+YOUR_SYSTEM_PROMPT = "You are a mathematician, trying to solve the problems asked by the users." \
+"For every question, you need to be strict and careful. Try to think step by step and make every word you wrote explainable."
 
 
 USER_PROMPT = """

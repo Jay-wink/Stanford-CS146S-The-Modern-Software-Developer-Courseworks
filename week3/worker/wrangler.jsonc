@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "github-issues-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-06-27",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "GITHUB_API_BASE_URL": "https://api.github.com",
+    "MCP_AUTH_ENABLED": "true",
+    "MCP_SERVER_URL": "https://github-issues-mcp.jaywink-max.workers.dev/mcp",
+    "MCP_AUTH_ISSUER": "https://github-issues-mcp.jaywink-max.workers.dev",
+    "MCP_AUTH_AUDIENCE": "https://github-issues-mcp.jaywink-max.workers.dev/mcp",
+    "MCP_AUTH_REQUIRED_SCOPE": "github-issues:read"
+  }
+}

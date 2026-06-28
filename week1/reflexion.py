@@ -14,8 +14,7 @@ the function is_valid_password(password: str) -> bool. No prose or comments.
 Keep the implementation minimal.
 """
 
-# TODO: Fill this in!
-YOUR_REFLEXION_PROMPT = ""
+YOUR_REFLEXION_PROMPT = "When you are pointed out your mistakes in the previous replies or user is not satisfied with your reply because his goal is not accomplished, go back to your previous replies and check step by step what is wrong"
 
 
 # Ground-truth test suite used to evaluate generated code
@@ -92,11 +91,11 @@ def generate_initial_function(system_prompt: str) -> str:
 
 
 def your_build_reflexion_context(prev_code: str, failures: List[str]) -> str:
-    """TODO: Build the user message for the reflexion step using prev_code and failures.
+    """Build the user message for the reflexion step using prev_code and failures.
 
     Return a string that will be sent as the user content alongside the reflexion system prompt.
     """
-    return ""
+    return f"Here is the previous code {prev_code}. Here are the failures {failures}."
 
 
 def apply_reflexion(
